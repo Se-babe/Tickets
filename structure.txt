@@ -1,0 +1,8 @@
+ticket_app/
+│── app.py
+│── templates/
+│     ├── index.html
+│     ├── booking.html
+│     └── success.html
+│── static/
+│     └── style.css

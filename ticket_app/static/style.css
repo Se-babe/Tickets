@@ -1,0 +1,98 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #F5F5F5;
+  color: #333;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('/static/stadium.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero.small {
+  padding: 50px 20px;
+}
+
+.hero h1, .hero h2 {
+  font-weight: 700;
+  margin: 0;
+}
+
+.hero .date {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.fixture-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.fixture-card h2 {
+  color: #FF6600;
+}
+
+.price {
+  font-weight: 700;
+  color: #FF6600;
+  font-size: 1.3rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #FF6600;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background: #e65c00;
+}
+
+.form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  max-width: 500px;
+  margin: 30px auto;
+}
+
+form label {
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form input:focus {
+  border-color: #FF6600;
+  outline: none;
+  box-shadow: 0 0 5px rgba(255,102,0,0.3);
+}

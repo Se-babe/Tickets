@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Uganda vs Senegal Tickets</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Uganda vs Senegal</h1>
+    <p class="date">Sat, 23 Aug 2025 • Mandela National Stadium</p>
+    <a href="{{ url_for('book') }}" class="btn-primary"> Book Tickets</a>
+  </div>
+
+  <!-- Fixture Section -->
+  <div class="container">
+    <div class="fixture-card">
+      <h2>CAF Qualifiers</h2>
+      <p><strong>Uganda Cranes</strong> 🇺🇬 vs <strong>Senegal Lions</strong> </p>
+      <p>Kick-off: 17:00 PM EAT</p>
+      <p>Price: <span class="price">UGX 20,000</span></p>
+      <a href="{{ url_for('book') }}" class="btn-primary">Get Ticket</a>
+    </div>
+  </div>
+</body>
+</html>
